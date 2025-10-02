@@ -7,6 +7,7 @@ CREATE DATABASE Facultad;
 USE Facultad;
 
 
+
 -- CREACIÓN DE LAS TABLAS
 	/* Borramos las tablas si existen. 
     Esto no es totalmente necesario ya que anteriormente se eliminó y creó de nuevo la base de datos. 
